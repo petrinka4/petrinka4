@@ -2,7 +2,7 @@
 
 ### QA Automation Engineer | Python & Playwright Specialist
 
-[LinkedIn](https://by.linkedin.com/in/nikita-m-3a2b59303) · [Telegram](https://t.me/petrinka4) · [Email](nikitaboss102@gmail.com)
+[LinkedIn](https://by.linkedin.com/in/nikita-m-3a2b59303) · [Telegram](https://t.me/petrinka4) · [Email](mailto:nikitaboss102@gmail.com)
 
 ---
 
@@ -50,21 +50,36 @@ My priorities:
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Tech Stack & Tools
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, Bash |
-| UI Automation | Playwright, pytest-playwright |
-| Test Framework | pytest, pytest-xdist |
-| API Testing | Requests, HTTPX |
-| Data Validation | jsonschema, Pydantic |
-| Test Data | Faker |
-| Reporting | Allure Report, Playwright traces |
-| CI/CD | GitHub Actions |
-| Infrastructure | Docker, Docker Compose, Linux |
-| Version Control | Git, GitHub |
-| Databases | PostgreSQL |
+### Test Automation & Quality Engineering
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![pytest-playwright](https://img.shields.io/badge/pytest--playwright-2EAD33?style=flat-square)
+![pytest-xdist](https://img.shields.io/badge/pytest--xdist-005571?style=flat-square)
+![Allure Report](https://img.shields.io/badge/Allure_Report-FF9900?style=flat-square)
+
+### API Testing & Data Validation
+
+![REST API Testing](https://img.shields.io/badge/REST_API_Testing-005571?style=flat-square)
+![Requests](https://img.shields.io/badge/Requests-2A6F97?style=flat-square)
+![HTTPX](https://img.shields.io/badge/HTTPX-1C1C1C?style=flat-square)
+![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=flat-square&logo=json&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Faker](https://img.shields.io/badge/Faker-6C3483?style=flat-square)
+
+### Infrastructure, CI/CD & Environments
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ---
 
@@ -74,7 +89,12 @@ My priorities:
 
 **Role:** Automation Framework Architect / Lead Author
 
-**Stack:** Python · pytest · Playwright · pytest-xdist · Allure · GitHub Actions
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![pytest-xdist](https://img.shields.io/badge/pytest--xdist-005571?style=flat-square)
+![Allure Report](https://img.shields.io/badge/Allure_Report-FF9900?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 A reusable UI automation framework built around the Page Object Model and component-level abstractions.
 
@@ -100,7 +120,13 @@ A reusable UI automation framework built around the Page Object Model and compon
 
 **Role:** Automation Framework Architect / Lead Author
 
-**Stack:** Python · pytest · Requests · jsonschema · Pydantic · Faker · Allure
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2A6F97?style=flat-square)
+![JSON Schema](https://img.shields.io/badge/JSON_Schema-000000?style=flat-square&logo=json&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Faker](https://img.shields.io/badge/Faker-6C3483?style=flat-square)
+![Allure Report](https://img.shields.io/badge/Allure_Report-FF9900?style=flat-square)
 
 A modular REST API testing framework with reusable API clients, structured response validation, and reproducible test data.
 
