@@ -1,6 +1,6 @@
 # Hi there, I'm Nikita Melnikov 👋
 
-### QA Automation Engineer | Python & Playwright Specialist
+### QA Automation Engineer | Python | Playwright Specialist
 
 [LinkedIn](https://by.linkedin.com/in/nikita-m-3a2b59303) · [Telegram](https://t.me/petrinka4) · [Email](mailto:nikitaboss102@gmail.com)
 
