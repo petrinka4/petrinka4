@@ -22,20 +22,6 @@ My priorities:
 
 ## ⚙️ Core Expertise
 
-### Framework Architecture
-- Page Object Model (POM) and reusable UI components.
-- Dedicated API clients and API Object Models.
-- Reusable pytest fixtures for setup, teardown, and dependency injection.
-- Separate layers for tests, configuration, test data, and utilities.
-- JSON Schema validation and typed response models.
-
-### Performance & Stability
-- Parallel execution with pytest-xdist.
-- Flaky-test investigation and mitigation.
-- Dynamic test data generation with Faker.
-- Playwright auto-waiting and reliable locators.
-- Isolated browser contexts and independent test data.
-
 ### DevOps & Delivery
 - Automated test pipelines with GitHub Actions.
 - Containerized execution with Docker.
